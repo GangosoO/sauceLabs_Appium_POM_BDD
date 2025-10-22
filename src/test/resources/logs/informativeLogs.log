@@ -1,0 +1,217 @@
+02:47:11.799 INFO  AUTOMATION - beforeAll
+02:47:11.838 INFO  AUTOMATION - before: Logout
+02:47:18.095 INFO  AUTOMATION - Esperando que la pagina LoginPage cargue
+02:47:19.005 INFO  AUTOMATION - LoginPage ha cargado satisfactoriamente
+02:47:19.005 INFO  AUTOMATION - Escribiendo el username
+02:47:19.553 INFO  AUTOMATION - Escribiendo el password
+02:47:20.733 INFO  AUTOMATION - Escribiendo Click en el Boton
+02:47:21.452 INFO  AUTOMATION - Esperando que la pagina ShoppingPage cargue
+02:47:22.633 INFO  AUTOMATION - ShoppingPage ha cargado satisfactoriamente
+02:47:22.636 INFO  AUTOMATION - Abrieldo el Burger menu
+02:47:22.726 INFO  AUTOMATION - Esperando que la pagina BurgerMenu cargue
+02:47:24.350 INFO  AUTOMATION - BurgerMenu ha cargado satisfactoriamente
+02:47:24.359 INFO  AUTOMATION - Haciendo click en X del bueger menu
+02:47:24.462 INFO  AUTOMATION - Esperando que la pagina LoginPage cargue
+02:47:26.155 INFO  AUTOMATION - LoginPage ha cargado satisfactoriamente
+02:47:26.157 INFO  AUTOMATION - Verificando la pagina de login
+02:47:26.487 INFO  AUTOMATION - after: Logout, status: PASSED
+02:47:27.349 INFO  AUTOMATION - before: Cerrar burger Menu
+02:47:33.367 INFO  AUTOMATION - Esperando que la pagina LoginPage cargue
+02:47:34.447 INFO  AUTOMATION - LoginPage ha cargado satisfactoriamente
+02:47:34.448 INFO  AUTOMATION - Escribiendo el username
+02:47:35.002 INFO  AUTOMATION - Escribiendo el password
+02:47:36.132 INFO  AUTOMATION - Escribiendo Click en el Boton
+02:47:36.737 INFO  AUTOMATION - Esperando que la pagina ShoppingPage cargue
+02:47:38.000 INFO  AUTOMATION - ShoppingPage ha cargado satisfactoriamente
+02:47:38.001 INFO  AUTOMATION - Abrieldo el Burger menu
+02:47:38.099 INFO  AUTOMATION - Esperando que la pagina BurgerMenu cargue
+02:47:39.764 INFO  AUTOMATION - BurgerMenu ha cargado satisfactoriamente
+02:47:39.766 INFO  AUTOMATION - Haciendo click en X del bueger menu
+02:47:39.846 INFO  AUTOMATION - Esperando que la pagina ShoppingPage cargue
+02:47:41.515 INFO  AUTOMATION - ShoppingPage ha cargado satisfactoriamente
+02:47:41.515 INFO  AUTOMATION - Verificando la pagina de Shopping
+02:47:41.621 INFO  AUTOMATION - after: Cerrar burger Menu, status: PASSED
+02:47:42.136 INFO  AUTOMATION - before: Item Detail Deeplinks
+02:47:47.623 INFO  AUTOMATION - Esperando que la pagina ItemDetailPage cargue
+02:47:48.930 INFO  AUTOMATION - ItemDetailPage ha cargado satisfactoriamente
+02:47:48.930 INFO  AUTOMATION - Verificando la pagina del detalle del Item
+02:47:52.133 INFO  AUTOMATION - Verificar la informacion del Item
+02:47:52.246 INFO  AUTOMATION - after: Item Detail Deeplinks, status: PASSED
+02:47:52.737 INFO  AUTOMATION - before: Shopping Deeplinks
+02:47:57.840 INFO  AUTOMATION - Esperando que la pagina ShoppingPage cargue
+02:47:59.298 INFO  AUTOMATION - ShoppingPage ha cargado satisfactoriamente
+02:47:59.298 INFO  AUTOMATION - Verificando la pagina de Shopping
+02:47:59.417 INFO  AUTOMATION - Verificando la cantidad de items en el carrito: 2
+02:47:59.440 INFO  AUTOMATION - after: Shopping Deeplinks, status: PASSED
+02:47:59.783 INFO  AUTOMATION - before: Verificar la UI de la pagina de Item Detail
+02:48:05.054 INFO  AUTOMATION - Esperando que la pagina LoginPage cargue
+02:48:06.008 INFO  AUTOMATION - LoginPage ha cargado satisfactoriamente
+02:48:06.008 INFO  AUTOMATION - Escribiendo el username
+02:48:06.550 INFO  AUTOMATION - Escribiendo el password
+02:48:07.709 INFO  AUTOMATION - Escribiendo Click en el Boton
+02:48:08.348 INFO  AUTOMATION - Esperando que la pagina ShoppingPage cargue
+02:48:09.606 INFO  AUTOMATION - ShoppingPage ha cargado satisfactoriamente
+02:48:09.607 INFO  AUTOMATION - Haciendo click en la imagen del item segun su index
+02:48:09.702 INFO  AUTOMATION - Esperando que la pagina ItemDetailPage cargue
+02:48:10.709 INFO  AUTOMATION - ItemDetailPage ha cargado satisfactoriamente
+02:48:10.712 INFO  AUTOMATION - Verificando la pagina del detalle del Item
+02:48:13.969 INFO  AUTOMATION - after: Verificar la UI de la pagina de Item Detail, status: PASSED
+02:48:14.511 INFO  AUTOMATION - before: Boton Back to Products
+02:48:18.272 INFO  AUTOMATION - Esperando que la pagina LoginPage cargue
+02:48:19.230 INFO  AUTOMATION - LoginPage ha cargado satisfactoriamente
+02:48:19.230 INFO  AUTOMATION - Escribiendo el username
+02:48:19.775 INFO  AUTOMATION - Escribiendo el password
+02:48:20.438 INFO  AUTOMATION - Escribiendo Click en el Boton
+02:48:21.439 INFO  AUTOMATION - Esperando que la pagina ShoppingPage cargue
+02:48:22.589 INFO  AUTOMATION - ShoppingPage ha cargado satisfactoriamente
+02:48:22.590 INFO  AUTOMATION - Haciendo click en la imagen del item segun su index
+02:48:22.748 INFO  AUTOMATION - Esperando que la pagina ItemDetailPage cargue
+02:48:23.777 INFO  AUTOMATION - ItemDetailPage ha cargado satisfactoriamente
+02:48:23.778 INFO  AUTOMATION - Haciendo Click en BackToProducts
+02:48:24.586 INFO  AUTOMATION - Esperando que la pagina ShoppingPage cargue
+02:48:24.651 INFO  AUTOMATION - ShoppingPage ha cargado satisfactoriamente
+02:48:24.652 INFO  AUTOMATION - Verificando la pagina de Shopping
+02:48:24.769 INFO  AUTOMATION - after: Boton Back to Products, status: PASSED
+02:48:25.190 INFO  AUTOMATION - before: Regresar con Back
+02:48:30.154 INFO  AUTOMATION - Esperando que la pagina LoginPage cargue
+02:48:31.305 INFO  AUTOMATION - LoginPage ha cargado satisfactoriamente
+02:48:31.306 INFO  AUTOMATION - Escribiendo el username
+02:48:31.872 INFO  AUTOMATION - Escribiendo el password
+02:48:33.006 INFO  AUTOMATION - Escribiendo Click en el Boton
+02:48:33.615 INFO  AUTOMATION - Esperando que la pagina ShoppingPage cargue
+02:48:34.896 INFO  AUTOMATION - ShoppingPage ha cargado satisfactoriamente
+02:48:34.898 INFO  AUTOMATION - Haciendo click en la imagen del item segun su index
+02:48:35.021 INFO  AUTOMATION - Esperando que la pagina ItemDetailPage cargue
+02:48:36.018 INFO  AUTOMATION - ItemDetailPage ha cargado satisfactoriamente
+02:48:36.020 INFO  AUTOMATION - Presionando atras en el dispositivo movil
+02:48:36.107 INFO  AUTOMATION - Esperando que la pagina ShoppingPage cargue
+02:48:36.854 INFO  AUTOMATION - ShoppingPage ha cargado satisfactoriamente
+02:48:36.854 INFO  AUTOMATION - Verificando la pagina de Shopping
+02:48:36.982 INFO  AUTOMATION - after: Regresar con Back, status: PASSED
+02:48:37.506 INFO  AUTOMATION - before: Credenciales
+02:48:41.583 INFO  AUTOMATION - Esperando que la pagina LoginPage cargue
+02:48:42.520 INFO  AUTOMATION - LoginPage ha cargado satisfactoriamente
+02:48:42.520 INFO  AUTOMATION - Escribiendo el username
+02:48:43.073 INFO  AUTOMATION - Escribiendo el password
+02:48:44.206 INFO  AUTOMATION - Escribiendo Click en el Boton
+02:48:44.819 INFO  AUTOMATION - Esperando que el menasje de error aparezca
+02:48:45.484 INFO  AUTOMATION - Verificando el Mensaje de Error
+02:48:45.516 INFO  AUTOMATION - after: Credenciales, status: PASSED
+02:48:45.973 INFO  AUTOMATION - before: Credenciales
+02:48:49.522 INFO  AUTOMATION - Esperando que la pagina LoginPage cargue
+02:48:50.462 INFO  AUTOMATION - LoginPage ha cargado satisfactoriamente
+02:48:50.463 INFO  AUTOMATION - Escribiendo el username
+02:48:51.005 INFO  AUTOMATION - Escribiendo el password
+02:48:52.154 INFO  AUTOMATION - Escribiendo Click en el Boton
+02:48:52.777 INFO  AUTOMATION - Esperando que el menasje de error aparezca
+02:48:53.534 INFO  AUTOMATION - Verificando el Mensaje de Error
+02:48:53.555 INFO  AUTOMATION - after: Credenciales, status: PASSED
+02:48:54.111 INFO  AUTOMATION - before: Verificar la UI de la pagina de Login
+02:48:57.784 INFO  AUTOMATION - Esperando que la pagina LoginPage cargue
+02:48:58.860 INFO  AUTOMATION - LoginPage ha cargado satisfactoriamente
+02:48:58.861 INFO  AUTOMATION - Verificando la pagina de login
+02:48:58.919 INFO  AUTOMATION - after: Verificar la UI de la pagina de Login, status: PASSED
+02:48:59.438 INFO  AUTOMATION - before: Usuario loguea Haciendo Tap
+02:49:03.245 INFO  AUTOMATION - Esperando que la pagina LoginPage cargue
+02:49:04.199 INFO  AUTOMATION - LoginPage ha cargado satisfactoriamente
+02:49:04.200 INFO  AUTOMATION - Haciendo tap en el label de standard_user
+02:49:06.330 INFO  AUTOMATION - Haciendo Click en el Login
+02:49:08.976 INFO  AUTOMATION - Esperando que la pagina ShoppingPage cargue
+02:49:10.140 INFO  AUTOMATION - ShoppingPage ha cargado satisfactoriamente
+02:49:10.141 INFO  AUTOMATION - Verificando la pagina de Shopping
+02:49:10.274 INFO  AUTOMATION - after: Usuario loguea Haciendo Tap, status: PASSED
+02:49:10.703 INFO  AUTOMATION - before: Verificar Label de Credenciales
+02:49:15.493 INFO  AUTOMATION - Esperando que la pagina LoginPage cargue
+02:49:16.418 INFO  AUTOMATION - LoginPage ha cargado satisfactoriamente
+02:49:16.419 INFO  AUTOMATION - Verificando los 4 elementos visibles
+02:49:19.402 INFO  AUTOMATION - after: Verificar Label de Credenciales, status: PASSED
+02:49:19.837 INFO  AUTOMATION - before: Verificar la UI de la pagina de Shopping
+02:49:23.322 INFO  AUTOMATION - Esperando que la pagina LoginPage cargue
+02:49:24.224 INFO  AUTOMATION - LoginPage ha cargado satisfactoriamente
+02:49:24.225 INFO  AUTOMATION - Escribiendo el username
+02:49:24.769 INFO  AUTOMATION - Escribiendo el password
+02:49:25.939 INFO  AUTOMATION - Escribiendo Click en el Boton
+02:49:26.540 INFO  AUTOMATION - Esperando que la pagina ShoppingPage cargue
+02:49:27.719 INFO  AUTOMATION - ShoppingPage ha cargado satisfactoriamente
+02:49:27.720 INFO  AUTOMATION - Verificando la pagina de Shopping
+02:49:27.840 INFO  AUTOMATION - after: Verificar la UI de la pagina de Shopping, status: PASSED
+02:49:28.240 INFO  AUTOMATION - before: Agregar al carrito arrastrando
+02:49:32.096 INFO  AUTOMATION - Esperando que la pagina LoginPage cargue
+02:49:33.103 INFO  AUTOMATION - LoginPage ha cargado satisfactoriamente
+02:49:33.103 INFO  AUTOMATION - Escribiendo el username
+02:49:33.644 INFO  AUTOMATION - Escribiendo el password
+02:49:34.819 INFO  AUTOMATION - Escribiendo Click en el Boton
+02:49:35.438 INFO  AUTOMATION - Esperando que la pagina ShoppingPage cargue
+02:49:36.637 INFO  AUTOMATION - ShoppingPage ha cargado satisfactoriamente
+02:49:36.775 INFO  AUTOMATION - Esperamos ques se ordene la lista
+02:49:38.294 INFO  AUTOMATION - Arrastrando el item hacia la barra para agregar al carrito segun index
+02:49:53.582 INFO  AUTOMATION - Verificando la cantidad de items en el carrito: 3
+02:49:54.206 INFO  AUTOMATION - after: Agregar al carrito arrastrando, status: PASSED
+02:49:54.639 INFO  AUTOMATION - before: Mensajes de error
+02:49:57.815 INFO  AUTOMATION - Esperando que la pagina LoginPage cargue
+02:49:58.750 INFO  AUTOMATION - LoginPage ha cargado satisfactoriamente
+02:49:58.751 INFO  AUTOMATION - Escribiendo el username
+02:49:58.781 INFO  AUTOMATION - Escribiendo el password
+02:49:59.849 INFO  AUTOMATION - Escribiendo Click en el Boton
+02:50:00.705 INFO  AUTOMATION - Esperando que la pagina ShoppingPage cargue
+02:50:01.852 INFO  AUTOMATION - ShoppingPage ha cargado satisfactoriamente
+02:50:01.923 INFO  AUTOMATION - Esperamos ques se ordene la lista
+02:50:03.428 INFO  AUTOMATION - Arrastrando el item hacia la barra para agregar al carrito segun index
+02:50:14.161 INFO  AUTOMATION - Esperando que la pagina YourCartPage cargue
+02:50:15.177 INFO  AUTOMATION - YourCartPage ha cargado satisfactoriamente
+02:50:15.177 INFO  AUTOMATION - Haciendo click en el boton de checkout
+02:50:18.259 INFO  AUTOMATION - Esperando que la pagina YourInformationPage cargue
+02:50:19.256 INFO  AUTOMATION - YourInformationPage ha cargado satisfactoriamente
+02:50:21.356 INFO  AUTOMATION - Haciendo click en el continue
+02:50:22.649 INFO  AUTOMATION - after: Mensajes de error, status: PASSED
+02:50:23.262 INFO  AUTOMATION - before: Mensajes de error
+02:50:26.886 INFO  AUTOMATION - Esperando que la pagina LoginPage cargue
+02:50:27.851 INFO  AUTOMATION - LoginPage ha cargado satisfactoriamente
+02:50:27.851 INFO  AUTOMATION - Escribiendo el username
+02:50:27.897 INFO  AUTOMATION - Escribiendo el password
+02:50:28.982 INFO  AUTOMATION - Escribiendo Click en el Boton
+02:50:29.570 INFO  AUTOMATION - Esperando que la pagina ShoppingPage cargue
+02:50:30.707 INFO  AUTOMATION - ShoppingPage ha cargado satisfactoriamente
+02:50:30.796 INFO  AUTOMATION - Esperamos ques se ordene la lista
+02:50:32.301 INFO  AUTOMATION - Arrastrando el item hacia la barra para agregar al carrito segun index
+02:50:43.077 INFO  AUTOMATION - Esperando que la pagina YourCartPage cargue
+02:50:44.031 INFO  AUTOMATION - YourCartPage ha cargado satisfactoriamente
+02:50:44.031 INFO  AUTOMATION - Haciendo click en el boton de checkout
+02:50:47.099 INFO  AUTOMATION - Esperando que la pagina YourInformationPage cargue
+02:50:48.093 INFO  AUTOMATION - YourInformationPage ha cargado satisfactoriamente
+02:50:49.729 INFO  AUTOMATION - Haciendo click en el continue
+02:50:51.016 INFO  AUTOMATION - after: Mensajes de error, status: PASSED
+02:50:51.481 INFO  AUTOMATION - before: Mensajes de error
+02:50:54.909 INFO  AUTOMATION - Esperando que la pagina LoginPage cargue
+02:50:55.840 INFO  AUTOMATION - LoginPage ha cargado satisfactoriamente
+02:50:55.840 INFO  AUTOMATION - Escribiendo el username
+02:50:56.378 INFO  AUTOMATION - Escribiendo el password
+02:50:57.534 INFO  AUTOMATION - Escribiendo Click en el Boton
+02:50:58.148 INFO  AUTOMATION - Esperando que la pagina ShoppingPage cargue
+02:50:59.275 INFO  AUTOMATION - ShoppingPage ha cargado satisfactoriamente
+02:50:59.350 INFO  AUTOMATION - Esperamos ques se ordene la lista
+02:51:00.855 INFO  AUTOMATION - Arrastrando el item hacia la barra para agregar al carrito segun index
+02:51:11.515 INFO  AUTOMATION - Esperando que la pagina YourCartPage cargue
+02:51:12.561 INFO  AUTOMATION - YourCartPage ha cargado satisfactoriamente
+02:51:12.561 INFO  AUTOMATION - Haciendo click en el boton de checkout
+02:51:15.655 INFO  AUTOMATION - Esperando que la pagina YourInformationPage cargue
+02:51:16.648 INFO  AUTOMATION - YourInformationPage ha cargado satisfactoriamente
+02:51:18.283 INFO  AUTOMATION - Haciendo click en el continue
+02:51:19.542 INFO  AUTOMATION - after: Mensajes de error, status: PASSED
+02:51:20.031 INFO  AUTOMATION - before: Eliminar item usando swipe
+02:51:23.533 INFO  AUTOMATION - Esperando que la pagina LoginPage cargue
+02:51:24.416 INFO  AUTOMATION - LoginPage ha cargado satisfactoriamente
+02:51:24.417 INFO  AUTOMATION - Escribiendo el username
+02:51:24.958 INFO  AUTOMATION - Escribiendo el password
+02:51:26.107 INFO  AUTOMATION - Escribiendo Click en el Boton
+02:51:26.715 INFO  AUTOMATION - Esperando que la pagina ShoppingPage cargue
+02:51:27.852 INFO  AUTOMATION - ShoppingPage ha cargado satisfactoriamente
+02:51:27.938 INFO  AUTOMATION - Esperamos ques se ordene la lista
+02:51:29.442 INFO  AUTOMATION - Arrastrando el item hacia la barra para agregar al carrito segun index
+02:51:40.152 INFO  AUTOMATION - Esperando que la pagina YourCartPage cargue
+02:51:41.230 INFO  AUTOMATION - YourCartPage ha cargado satisfactoriamente
+02:51:41.231 INFO  AUTOMATION - Eliminando un item de la lista por su index
+02:51:43.348 INFO  AUTOMATION - Haciendo tap en el boton del tacho
+02:51:46.605 INFO  AUTOMATION - Verificando la cantidad de items en el carrito: 1
+02:51:47.262 INFO  AUTOMATION - after: Eliminar item usando swipe, status: PASSED
+02:51:47.709 INFO  AUTOMATION - afterAll
